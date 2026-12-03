@@ -268,6 +268,8 @@ export const projects = [
       { name: "utils/", detail: "Site parsers, storage schema, AniList client, insights metrics" },
       { name: "popup/ + dashboard/", detail: "Live Now Watching UI and longer-range stats" },
     ],
+    demo: "https://chromewebstore.google.com/detail/shiori/ljmlpholjaoeehdfidhmfffcppkenabd",
+    demoLabel: "Add to Chrome",
     code: "https://github.com/SatyanThayaparan/anime-tracker",
   },
 ];

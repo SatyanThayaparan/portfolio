@@ -836,7 +836,7 @@ export default function App() {
                     <div className="album-actions">
                       {selectedProject.demo && (
                         <a href={selectedProject.demo} target="_blank" rel="noreferrer">
-                          Live demo
+                          {selectedProject.demoLabel || "Live demo"}
                         </a>
                       )}
                       {selectedProject.code && (
